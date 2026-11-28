@@ -1,4 +1,4 @@
-FROM ghcr.io/windmill-labs/windmill-extra:latest
+FROM ghcr.io/windmill-labs/windmill-full:latest
 
 ENV PORT=8080
 ENV RUST_LOG=info
